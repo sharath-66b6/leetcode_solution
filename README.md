@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sharath-66b6/leetcode_solution/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharath-66b6/leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/sharath-66b6/leetcode_solution/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/sharath-66b6/leetcode_solution/tree/master/0036-valid-sudoku) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sharath-66b6/leetcode_solution/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/sharath-66b6/leetcode_solution/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sharath-66b6/leetcode_solution/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/sharath-66b6/leetcode_solution/tree/master/0039-combination-sum) |
