@@ -456,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0940-fruit-into-baskets](https://github.com/sharath-66b6/leetcode_solution/tree/master/0940-fruit-into-baskets) |
 | [0945-snakes-and-ladders](https://github.com/sharath-66b6/leetcode_solution/tree/master/0945-snakes-and-ladders) |
 | [0952-word-subsets](https://github.com/sharath-66b6/leetcode_solution/tree/master/0952-word-subsets) |
+| [0956-tallest-billboard](https://github.com/sharath-66b6/leetcode_solution/tree/master/0956-tallest-billboard) |
 | [1006-vowel-spellchecker](https://github.com/sharath-66b6/leetcode_solution/tree/master/1006-vowel-spellchecker) |
 | [1025-minimum-cost-for-tickets](https://github.com/sharath-66b6/leetcode_solution/tree/master/1025-minimum-cost-for-tickets) |
 | [1036-rotting-oranges](https://github.com/sharath-66b6/leetcode_solution/tree/master/1036-rotting-oranges) |
@@ -691,6 +692,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0868-push-dominoes](https://github.com/sharath-66b6/leetcode_solution/tree/master/0868-push-dominoes) |
 | [0905-length-of-longest-fibonacci-subsequence](https://github.com/sharath-66b6/leetcode_solution/tree/master/0905-length-of-longest-fibonacci-subsequence) |
 | [0934-bitwise-ors-of-subarrays](https://github.com/sharath-66b6/leetcode_solution/tree/master/0934-bitwise-ors-of-subarrays) |
+| [0956-tallest-billboard](https://github.com/sharath-66b6/leetcode_solution/tree/master/0956-tallest-billboard) |
 | [1025-minimum-cost-for-tickets](https://github.com/sharath-66b6/leetcode_solution/tree/master/1025-minimum-cost-for-tickets) |
 | [1063-best-sightseeing-pair](https://github.com/sharath-66b6/leetcode_solution/tree/master/1063-best-sightseeing-pair) |
 | [1111-minimum-score-triangulation-of-polygon](https://github.com/sharath-66b6/leetcode_solution/tree/master/1111-minimum-score-triangulation-of-polygon) |
@@ -1440,4 +1442,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1068-product-sales-analysis-i](https://github.com/sharath-66b6/leetcode_solution/tree/master/1068-product-sales-analysis-i) |
+## Meet in the Middle
+|  |
+| ------- |
+| [0956-tallest-billboard](https://github.com/sharath-66b6/leetcode_solution/tree/master/0956-tallest-billboard) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0956-tallest-billboard](https://github.com/sharath-66b6/leetcode_solution/tree/master/0956-tallest-billboard) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0956-tallest-billboard](https://github.com/sharath-66b6/leetcode_solution/tree/master/0956-tallest-billboard) |
 <!---LeetCode Topics End-->
