@@ -1454,4 +1454,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0956-tallest-billboard](https://github.com/sharath-66b6/leetcode_solution/tree/master/0956-tallest-billboard) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/sharath-66b6/leetcode_solution/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/sharath-66b6/leetcode_solution/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
