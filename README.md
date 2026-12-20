@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3430-count-days-without-meetings](https://github.com/sharath-66b6/leetcode_solution/tree/master/3430-count-days-without-meetings) |
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/sharath-66b6/leetcode_solution/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
 | [3748-sort-matrix-by-diagonals](https://github.com/sharath-66b6/leetcode_solution/tree/master/3748-sort-matrix-by-diagonals) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/sharath-66b6/leetcode_solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 ## String
 |  |
 | ------- |
@@ -645,6 +646,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3790-fruits-into-baskets-ii](https://github.com/sharath-66b6/leetcode_solution/tree/master/3790-fruits-into-baskets-ii) |
 | [3791-fruits-into-baskets-iii](https://github.com/sharath-66b6/leetcode_solution/tree/master/3791-fruits-into-baskets-iii) |
 | [3797-design-spreadsheet](https://github.com/sharath-66b6/leetcode_solution/tree/master/3797-design-spreadsheet) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/sharath-66b6/leetcode_solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3827-implement-router](https://github.com/sharath-66b6/leetcode_solution/tree/master/3827-implement-router) |
 ## Trie
 |  |
@@ -862,6 +864,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/sharath-66b6/leetcode_solution/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/sharath-66b6/leetcode_solution/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
 | [3743-reschedule-meetings-for-maximum-free-time-i](https://github.com/sharath-66b6/leetcode_solution/tree/master/3743-reschedule-meetings-for-maximum-free-time-i) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/sharath-66b6/leetcode_solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 ## String Matching
 |  |
 | ------- |
@@ -903,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/sharath-66b6/leetcode_solution/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3601-find-the-k-th-character-in-string-game-ii](https://github.com/sharath-66b6/leetcode_solution/tree/master/3601-find-the-k-th-character-in-string-game-ii) |
 | [3744-minimum-operations-to-make-array-elements-zero](https://github.com/sharath-66b6/leetcode_solution/tree/master/3744-minimum-operations-to-make-array-elements-zero) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/sharath-66b6/leetcode_solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 ## Counting
 |  |
 | ------- |
